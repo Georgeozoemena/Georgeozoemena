@@ -43,7 +43,7 @@ OT_IDENTITY_SYNC  ·  WHAT I DO
 STACK_MANIFEST
 ```
 
-`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `React Native` `Next.js` `Node.js` `Python` `Bootstrap` `Figma` `Photoshop` `Sketch` `Git`
+`HTML5` `CSS3` `JavaScript` `TypeScript` `React` `React Native` `Next.js` `Node.js` `Python` `Bootstrap` `TailwindCSS` `GSAP` `3D.js` `Figma` `Photoshop` `Sketch` `Git`
 
 ---
 

@@ -68,7 +68,7 @@ OT_VISUAL_INTEL  ·  GITHUB STATS
 LOCATE_SIGNAL
 ```
 
-[PORTFOLIO](https://detechbishop.vercel.app/) &nbsp;·&nbsp; [TWITTER\_X](https://twitter.com/detechbishop) &nbsp;·&nbsp; [GITHUB](https://github.com/georgeozoemena) &nbsp;·&nbsp; [FACEBOOK](https://fb.com/george)
+[PORTFOLIO](https://detechbishop.vercel.app/) &nbsp;·&nbsp; [TWITTER\_X](https://twitter.com/detechbishop) &nbsp;·&nbsp; [GITHUB](https://github.com/georgeozoemena) &nbsp;·&nbsp;
 
 ```
 SYS_ID: GEORGEOZOEMENA  ·  STATUS: OPERATIONAL

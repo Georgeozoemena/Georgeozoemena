@@ -101,8 +101,7 @@ OT_VISUAL_INTEL  ·  GITHUB STATS
 LOCATE_SIGNAL
 ```
 
-[🦇 PORTFOLIO](https://detechbishop.vercel.app/) &nbsp;·&nbsp; [🦇 TWITTER_X](https://twitter.com/detechbishop) &nbsp;·&nbsp; [🦇 GITHUB](https://github.com/georgeozoemena)
-
+[🦇 PORTFOLIO](https://detechbishop.vercel.app/) &nbsp;·&nbsp; [🦇 TWITTER_X](https://twitter.com/detechbishop) &nbsp;·&nbsp;
 <br>
 
 ```

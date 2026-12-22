@@ -45,7 +45,7 @@
 | `FULLSTACK WEB · FRONT-END` | React · JavaScript · TypeScript · TailwindCSS · CSS · Next.js |
 | `FULLSTACK WEB · BACKEND` | Node.js · Python · Express |
 | `MOBILE APP DEVELOPMENT` | React Native · Expo |
-| `PRODUCT DESIGN` | Figma · Photoshop |
+| `PRODUCT DESIGN` | Figma · Framer |
 
 ---
 
